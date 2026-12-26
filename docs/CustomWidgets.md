@@ -1,7 +1,6 @@
 # Custom widgets for GlassBar
 
-*Deutsche Fassung: [EigeneWidgets.md](EigeneWidgets.md). Setting names are quoted as they appear in the German UI; with
-the English UI they show in English.*
+*Deutsche Fassung: [EigeneWidgets.md](EigeneWidgets.md). Setting names are quoted as they appear in the English UI.*
 
 Custom widgets need no C# and no rebuild of GlassBar. A widget is a folder with a `widget.json` that tells GlassBar
 whether the data comes from a script, a URL or a file. GlassBar shows the result as a module in the dock and as a card in
@@ -9,12 +8,12 @@ the widget panel.
 
 ## In 3 steps
 
-1. **Settings → Widgets → custom widgets → "Vorlage anlegen"** (create template) and pick a template: *drives*
+1. **Settings → Widgets → custom widgets → "Create from template"** (create template) and pick a template: *drives*
    (PowerShell), *countdown* (Python), *web text* (URL) or *status file* (file) – to copy from and adapt.
 2. After a moment the widget shows up in the list by itself – GlassBar watches the widgets folder.
-3. **Switch the widget on** and place it in the dock under *Ansichten & Module* (views & modules).
+3. **Switch the widget on** and place it in the dock under *Views & modules* (views & modules).
 
-The widgets folder is `%AppData%\GlassBar\widgets\` (button "Widget-Ordner öffnen"). Every widget gets its own
+The widgets folder is `%AppData%\GlassBar\widgets\` (button "Open widget folder"). Every widget gets its own
 subfolder:
 
 ```
@@ -27,7 +26,7 @@ subfolder:
    └─ status.py
 ```
 
-GlassBar reloads new, changed or deleted `widget.json` files automatically (short notice above the dock); "Neu laden"
+GlassBar reloads new, changed or deleted `widget.json` files automatically (short notice above the dock); "Reload"
 (reload) in the settings does the same by hand. Changes to the script itself take effect on the next refresh.
 
 ## widget.json

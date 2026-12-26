@@ -33,12 +33,12 @@ Beendet GlassBar (Taskleiste kommt zurück), entfernt Programmordner, Startmenü
 
 | Aktion | Wie |
 |---|---|
-| Ansicht wechseln (Apps / Spaces / Player / eigene) | Mausrad oder Touchpad-Wischen über der Dock-Mitte, oder Tabs anklicken |
+| Ansicht wechseln (Apps / Arbeitsbereiche / Player / eigene) | Mausrad oder Touchpad-Wischen über der Dock-Mitte, oder Tabs anklicken |
 | Panel öffnen | Aktiven Tab nochmal klicken, Cover klicken, Launcher-Button |
 | Apps-Panel | Strg+Alt+D (im Panel: Strg+K = Suche, ↑/↓/Enter) |
 | Player | Strg+Alt+P |
 | Original-Taskleiste kurz zeigen | Strg+Alt+B |
-| Space anwenden | Strg+Alt+1–9 |
+| Arbeitsbereich anwenden | Strg+Alt+1–9 |
 | Lautstärke | Mausrad über den Statussymbolen oder dem Lautsprecher im Mini-Player |
 | Schnellaktionen | Rechtsklick aufs Dock (Einstellungen, Bildschirmrand, Auto-Ausblenden, Taskleiste zeigen, Pause, Beenden) |
 | Kalender | Klick auf die Uhr |
@@ -60,7 +60,7 @@ Mit „Dock pausieren“ kommt vorübergehend die Windows-Taskleiste zurück.
 - Kompaktes Dock (Standard): rund 20 % kleiner, Tabs nur als Symbol. Die Dock-Höhe folgt der Symbolgröße, der reservierte Platz ebenso.
 - Schrift: Manrope (eingebettet, SIL OFL) oder Segoe UI. Ein Schalter wechselt zwischen Dark und White Matte.
 - Farbschema: Dunkel (Graphit), Hell oder „Wie Windows“ (folgt dem Windows-App-Modus live).
-- Bildschirmrand: unten, oben, links oder rechts – auch je Bildschirm unterschiedlich (Bildschirme → „Eigene Position“). Seitlich zeigt das Dock die Apps senkrecht; Spaces und Player öffnen sich als Panel. „Links/Rechts“ bei der Ausrichtung bedeutet dort oben/unten.
+- Bildschirmrand: unten, oben, links oder rechts – auch je Bildschirm unterschiedlich (Bildschirme → „Eigene Position“). Seitlich zeigt das Dock die Apps senkrecht; Arbeitsbereiche und Player öffnen sich als Panel. „Links/Rechts“ bei der Ausrichtung bedeutet dort oben/unten.
 - Feinabstimmung: Größe der Oberfläche (85–130 %), Leuchten (Aus/Dezent/Kräftig/Neon), Hoher Kontrast, Deckkraft, Symbolgröße. Änderungen sind sofort in der Vorschau und im Dock sichtbar; „Abbrechen“ stellt den alten Stand wieder her.
 - Module (Uhr, System, Kalender, Timer, Wetter, Claude) lassen sich links, mittig oder rechts platzieren und umsortieren.
 - Eigene Ansichten: zusätzliche Tabs mit eigener App-Gruppe (Ansichten & Module → Eigene Ansichten).
@@ -95,7 +95,7 @@ Jede Quelle lässt sich unter Einstellungen → Position & Größe → Live-Akti
 
 Alle standardmäßig aus; Klick aufs Widget im Dock öffnet seine Ansicht, Position unter „Ansichten & Module“.
 
-- Lokal: Systemmonitor (CPU/GPU/RAM), Netzwerk-Rate, Zwischenablage (nur im Arbeitsspeicher, Passwort-Manager werden übersprungen), Pomodoro, Notizen/To-do (`%AppData%\GlassBar\notes.json`), Downloads (Ziehen in andere Apps), Papierkorb, Mikrofon & Kamera, Geräte-Akku (Bluetooth, Controller), Weltuhr.
+- Lokal: Systemmonitor (CPU/GPU/RAM), Netzwerk-Rate, Zwischenablage (nur im Arbeitsspeicher, Passwort-Manager werden übersprungen), Pomodoro, Notizen/To-do (`%AppData%\GlassBar\notes.json`), Downloads (Ziehen in andere Apps), Papierkorb, Mikrofon & Kamera, Geräte-Akku (Bluetooth, Controller), Weltuhr, Bildschirmzeit (`%AppData%\GlassBar\screentime.json`, 28 Tage), Farbpipette.
 - Mit Internet, erst nach dem Einschalten: GitHub (über die angemeldete GitHub CLI `gh`, kein Token in GlassBar), Dienste (eigene URLs oder `host:port`, Prüfung alle 5 Minuten), Kurse (CoinGecko, Stooq).
 - Benachrichtigungen (lokal): liest die Windows-Benachrichtigungen (nur im Arbeitsspeicher), gruppiert nach App mit Uhrzeit; „Verwerfen“ entfernt eine, „Alle löschen“ leert das Infocenter, ein Klick holt die App nach vorn. Die Zahl im Dock leuchtet bei neuen Meldungen; Apps im Dock bekommen ein kleines Badge mit ihrer Anzahl – nur wenn die Zuordnung sicher ist (AUMID, Paket, Programmpfad oder eindeutiger Name). Beim ersten Einschalten fragt Windows nach dem Zugriff; verweigert öffnet „Windows-Einstellungen öffnen“ Datenschutz → Benachrichtigungen. Je nach Windows-Version gibt Windows die Benachrichtigungen nur an Store-Apps heraus – dann sagt das Widget das, statt etwas anzuzeigen. Aktualisiert alle 4 Sekunden, solange es eingeschaltet ist (nicht während eines Spiels im Vollbild).
 
@@ -136,10 +136,9 @@ Prüft Rechner, Suche, Modul-Anordnung, Widget-Einstellungen und baut das Einste
 
 ## Updates
 
-Einstellungen, Pins, Spaces und Notizen liegen in `%AppData%\GlassBar` – getrennt vom Programmordner, ein Update ersetzt nur das Programm. Vor dem ersten Start einer neuen Version legt GlassBar eine Sicherung in `%AppData%\GlassBar\backups` an.
+Einstellungen, Pins, Arbeitsbereiche und Notizen liegen in `%AppData%\GlassBar` – getrennt vom Programmordner, ein Update ersetzt nur das Programm. Vor dem ersten Start einer neuen Version legt GlassBar eine Sicherung in `%AppData%\GlassBar\backups` an.
 
-
-**Über GitHub:** Jede neue Version auf `main` wird automatisch zu einem Release mit fertigen Paketen. Mit Einstellungen → System → „Updates von GitHub“ prüft GlassBar zusätzlich dort (über die angemeldete GitHub CLI `gh`, kein Token in GlassBar) und installiert per „Jetzt aktualisieren“ das passende Paket – auch auf PCs ohne Quellcode.
+**Ohne Konto:** Mit Einstellungen → System → „Automatisch auch auf GitHub prüfen“ schaut GlassBar alle 6 Stunden auf der öffentlichen Download-Seite [ahi3000/GlassBar-Releases](https://github.com/ahi3000/GlassBar-Releases) nach und installiert eine neue Version per Klick. Zu jedem Paket gehört eine `.sha256`-Prüfsumme; fehlt sie oder stimmt sie nicht, wird nichts installiert. Die Paketart (mit oder ohne mitgeliefertes .NET) bleibt gleich.
 
 `scripts\Install.ps1` merkt sich den Projektordner. Die installierte Version prüft lokal, ob dort eine neuere Version liegt, und meldet sich; „Jetzt aktualisieren“ unter Einstellungen → System führt das Skript aus und startet GlassBar neu. Nichts geht ins Netz.
 
@@ -200,8 +199,8 @@ Mit GlassBar startet ein kleiner Wächterprozess (`GlassBar.exe --watchdog`, ohn
 ## Daten
 
 - Fehlerprotokoll `error.log` nur, wenn Einstellungen → System → „Lokale Diagnose“ an ist (Standard: aus).
-- Einstellungen: `%AppData%\GlassBar\settings.json` (Pins, Spaces, Aussehen). Das Spotify-Token ist per DPAPI verschlüsselt.
-- Space-Vorschauen: `%AppData%\GlassBar\spaces\*.png`
+- Einstellungen: `%AppData%\GlassBar\settings.json` (Pins, Arbeitsbereiche, Aussehen). Das Spotify-Token ist per DPAPI verschlüsselt.
+- Arbeitsbereich-Vorschauen: `%AppData%\GlassBar\spaces\*.png`
 - Caches: `weather-cache.json`, `lyrics\`, `currency-rates.xml` (nur wenn die Module aktiv sind)
 - Absturzprotokoll `crash.log` (immer, klein, nur lokal) und `crash-history.txt` für die Neustart-Grenze
 - Angeheftete Zwischenablage-Einträge: `clipboard-pins.json` und Bilder in `clipboard-pins\`

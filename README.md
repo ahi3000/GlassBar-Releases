@@ -38,7 +38,7 @@ Clicking a module opens its own card above the dock: calendar, weather, quick se
 | 📸 **Screenshots** | Region (Ctrl+Alt+S), screen or window as PNG and to the clipboard, history with previews, text recognition (Windows OCR, local) |
 | 📝 **Quick notes** | Ctrl+Alt+N opens an input box anywhere, link notes to appointments, hint in the calendar card and the notch, reminder 5 minutes before |
 | 🏠 **Smart home** | Home Assistant: lights with brightness, switches, scenes, scripts, blinds, sensors and thermostats; token encrypted with DPAPI |
-| 🧩 **Widgets** | System monitor (with CPU, GPU and RAM model), network, clipboard, Pomodoro, notes, downloads, recycle bin, microphone & camera, device battery, world clock, GitHub, services and stock prices |
+| 🧩 **Widgets** | System monitor (with CPU, GPU and RAM model), network, clipboard, Pomodoro, notes, downloads, recycle bin, microphone & camera, device battery, world clock, screen time, color picker, GitHub, services and stock prices |
 | 🛠️ **Custom widgets** | A folder with `widget.json` plus any script (PowerShell, Python …), URL or file becomes a dock module with its own card, its own settings fields, four templates and live reload. [Guide](docs/CustomWidgets.md) |
 | 🎨 **Design studio** | 17 presets (dark and light), custom colors with a second accent as gradient, accent shimmer, corners, frame, edges, shadow, grain, icon spacing, dock height and font; export to and import from a file |
 | 💊 **Notch mode** | A slim pill at the top that expands on hover with music, weather, next appointment and Claude, with live activities for downloads, timers, Claude Code and CI runs |
@@ -90,7 +90,9 @@ Extract it, e.g. to `%LOCALAPPDATA%\Programs\GlassBar`, and start `GlassBar.exe`
 
 **Updates:** Settings → System → switch on the automatic update check. GlassBar then looks at this page every 6 hours – without an account – and installs a new version with one click; your settings in `%AppData%\GlassBar` are kept.
 
-**Checksum:** every zip has a `.sha256` file next to it. The updater checks it before installing; to check a manual download, run `Get-FileHash GlassBar-<version>-win-x64.zip` and compare with the file's content.
+**“Windows protected your PC”:** GlassBar is a private project without a paid code-signing certificate, so Windows does not know the publisher and SmartScreen may warn at the first start. That warning is justified: only continue (“More info” → “Run anyway”) if the file comes from this page and its checksum matches. Please leave SmartScreen itself switched on. On managed work PCs the start may be blocked altogether.
+
+**Checksum:** every download has a `.sha256` file next to it. The updater checks it and installs nothing if it is missing or wrong; to check a manual download, run `Get-FileHash GlassBar-<version>-setup.exe` and compare with the file's content.
 
 **Quit:** Right-click the dock → “Quit GlassBar”, or run `GlassBar.exe --exit`. The taskbar comes back.
 **Emergency:** `GlassBar.exe --restore-taskbar` brings the Windows taskbar back, even after a crash.
@@ -104,6 +106,8 @@ Extract it, e.g. to `%LOCALAPPDATA%\Programs\GlassBar`, and start `GlassBar.exe`
 | Apps panel | Ctrl+Alt+D, then Ctrl+K to search (also a calculator, units like “5 km in mi” and, when switched on, currencies) |
 | Player | Ctrl+Alt+P |
 | Quick note | Ctrl+Alt+N |
+| Focus mode on/off | Ctrl+Alt+F (quiet messages, calm dock, Pomodoro), also on a schedule or with chosen apps |
+| Color picker | Ctrl+Alt+I, with the widget switched on |
 | Screenshot (region) | Ctrl+Alt+S, with the widget switched on |
 | Claude Code: new session | Ctrl+Alt+C, with the Claude module switched on |
 | Briefly show the original taskbar | Ctrl+Alt+B |

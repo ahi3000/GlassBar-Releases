@@ -38,7 +38,7 @@ Ein Klick auf ein Modul öffnet eine eigene Karte darüber: Kalender, Wetter, Sc
 | 📸 **Bildschirmfotos** | Bereich (Strg+Alt+S), Bildschirm oder Fenster als PNG und in die Zwischenablage, Verlauf mit Vorschau, Texterkennung (Windows-OCR, lokal) |
 | 📝 **Schnellnotizen** | Strg+Alt+N öffnet überall ein Eingabefenster, Notizen mit Terminen verknüpfen, Hinweis in Kalender-Karte und Notch, Erinnerung 5 Minuten vorher |
 | 🏠 **Smart Home** | Home Assistant: Lichter mit Helligkeit, Schalter, Szenen, Skripte, Rollos, Sensoren und Thermostate; Token DPAPI-verschlüsselt |
-| 🧩 **Widgets** | Systemmonitor (mit CPU-, GPU- und RAM-Modell), Netzwerk, Zwischenablage, Pomodoro, Notizen, Downloads, Papierkorb, Mikrofon & Kamera, Geräte-Akku, Weltuhr, GitHub, Dienste und Kurse |
+| 🧩 **Widgets** | Systemmonitor (mit CPU-, GPU- und RAM-Modell), Netzwerk, Zwischenablage, Pomodoro, Notizen, Downloads, Papierkorb, Mikrofon & Kamera, Geräte-Akku, Weltuhr, Bildschirmzeit, Farbpipette, GitHub, Dienste und Kurse |
 | 🛠️ **Eigene Widgets** | Ordner mit `widget.json` + beliebigem Skript (PowerShell, Python …), URL oder Datei – wird zum Dock-Modul mit Karte, mit eigenen Einstellungsfeldern, vier Vorlagen und Live-Neuladen. [Anleitung](EigeneWidgets.md) |
 | 🎨 **Design-Studio** | 17 Vorlagen (dunkel und hell), eigene Farben mit zweiter Akzentfarbe als Verlauf, Akzent-Schimmer, Ecken, Rahmen, Kanten, Schatten, Körnung, Symbolabstand, Dock-Höhe und Schrift; als Datei exportieren und importieren |
 | 💊 **Notch-Modus** | Schmale Pille oben, die beim Darüberfahren mit Musik, Wetter, Termin und Claude aufklappt, mit Live-Aktivitäten für Downloads, Timer, Claude Code und CI-Läufe |
@@ -90,7 +90,9 @@ Entpacken, z. B. nach `%LOCALAPPDATA%\Programs\GlassBar`, und `GlassBar.exe` sta
 
 **Updates:** Einstellungen → System → automatische Update-Prüfung einschalten. GlassBar schaut dann alle 6 Stunden auf dieser Seite nach – ohne Konto – und installiert neue Versionen per Klick; deine Einstellungen in `%AppData%\GlassBar` bleiben erhalten.
 
-**Prüfsumme:** Zu jeder Zip gibt es eine `.sha256`-Datei. Das Update prüft sie vor dem Installieren; einen Download von Hand prüfst du mit `Get-FileHash GlassBar-<Version>-win-x64.zip` und vergleichst mit dem Inhalt der Datei.
+**„Der Computer wurde durch Windows geschützt“:** GlassBar ist ein privates Projekt ohne kostenpflichtiges Signatur-Zertifikat. Windows kennt den Herausgeber deshalb nicht, und SmartScreen kann beim ersten Start warnen. Die Warnung ist berechtigt: Nur fortfahren („Weitere Informationen“ → „Trotzdem ausführen“), wenn die Datei von dieser Seite stammt und die Prüfsumme stimmt. SmartScreen selbst bitte eingeschaltet lassen. Auf verwalteten Arbeits-PCs kann der Start ganz gesperrt sein.
+
+**Prüfsumme:** Zu jedem Download gibt es eine `.sha256`-Datei. Das Update prüft sie und installiert nichts, wenn sie fehlt oder nicht stimmt; einen Download von Hand prüfst du mit `Get-FileHash GlassBar-<Version>-setup.exe` und vergleichst mit dem Inhalt der Datei.
 
 **Beenden:** Rechtsklick aufs Dock → „GlassBar beenden“ oder `GlassBar.exe --exit`. Die Taskleiste kommt dann zurück.
 **Notfall:** `GlassBar.exe --restore-taskbar` holt die Windows-Taskleiste zurück, auch nach einem Absturz.
@@ -104,6 +106,8 @@ Entpacken, z. B. nach `%LOCALAPPDATA%\Programs\GlassBar`, und `GlassBar.exe` sta
 | Apps-Panel | Strg+Alt+D, darin Strg+K für die Suche (auch Rechner, Einheiten wie „5 km in mi“ und, wenn eingeschaltet, Währungen) |
 | Player | Strg+Alt+P |
 | Schnellnotiz | Strg+Alt+N |
+| Fokus-Modus an/aus | Strg+Alt+F (Meldungen stumm, ruhiges Dock, Pomodoro), auch nach Zeitplan oder bei bestimmten Apps |
+| Farbpipette | Strg+Alt+I, mit eingeschaltetem Widget |
 | Bildschirmfoto (Bereich) | Strg+Alt+S, mit eingeschaltetem Widget |
 | Claude Code: neue Sitzung | Strg+Alt+C, mit eingeschaltetem Claude-Modul |
 | Original-Taskleiste kurz zeigen | Strg+Alt+B |
