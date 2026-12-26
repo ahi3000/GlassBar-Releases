@@ -57,6 +57,7 @@ Mit „Dock pausieren“ kommt vorübergehend die Windows-Taskleiste zurück.
 ## Aussehen & Position
 
 - Darstellung: Dock, Notch (schmale Pille oben mittig, klappt bei Maus darauf mit Musik, Live-Songtext, Wetter, Termin, Timer, Claude und Apps auf) oder beides.
+- Notch: Platz (links/mittig/rechts), Aufklappen durch Maus, Strg + Maus oder nur Klick, Verzögerung (0–1500 ms) und Apps, bei denen sie ausgeblendet bleibt (Programmnamen, durch Komma getrennt). Meldungen kommen dann als eigenes Fenster.
 - Kompaktes Dock (Standard): rund 20 % kleiner, Tabs nur als Symbol. Die Dock-Höhe folgt der Symbolgröße, der reservierte Platz ebenso.
 - Schrift: Manrope (eingebettet, SIL OFL) oder Segoe UI. Ein Schalter wechselt zwischen Dark und White Matte.
 - Farbschema: Dunkel (Graphit), Hell oder „Wie Windows“ (folgt dem Windows-App-Modus live).
@@ -95,7 +96,7 @@ Jede Quelle lässt sich unter Einstellungen → Position & Größe → Live-Akti
 
 Alle standardmäßig aus; Klick aufs Widget im Dock öffnet seine Ansicht, Position unter „Ansichten & Module“.
 
-- Lokal: Systemmonitor (CPU/GPU/RAM), Netzwerk-Rate, Zwischenablage (nur im Arbeitsspeicher, Passwort-Manager werden übersprungen), Pomodoro, Notizen/To-do (`%AppData%\GlassBar\notes.json`), Downloads (Ziehen in andere Apps), Papierkorb, Mikrofon & Kamera, Geräte-Akku (Bluetooth, Controller), Weltuhr, Bildschirmzeit (`%AppData%\GlassBar\screentime.json`, 28 Tage), Farbpipette.
+- Lokal: Systemmonitor (CPU/GPU/RAM und die fünf größten Verbraucher, gemessen nur bei offener Karte), Netzwerk-Rate, Zwischenablage (nur im Arbeitsspeicher, Passwort-Manager werden übersprungen), Pomodoro, Notizen/To-do (`%AppData%\GlassBar\notes.json`), Downloads (Ziehen in andere Apps), Papierkorb, Mikrofon & Kamera, Geräte-Akku (Bluetooth, Controller), Weltuhr, Bildschirmzeit (`%AppData%\GlassBar\screentime.json`, 28 Tage), Farbpipette.
 - Mit Internet, erst nach dem Einschalten: GitHub (über die angemeldete GitHub CLI `gh`, kein Token in GlassBar), Dienste (eigene URLs oder `host:port`, Prüfung alle 5 Minuten), Kurse (CoinGecko, Stooq).
 - Benachrichtigungen (lokal): liest die Windows-Benachrichtigungen (nur im Arbeitsspeicher), gruppiert nach App mit Uhrzeit; „Verwerfen“ entfernt eine, „Alle löschen“ leert das Infocenter, ein Klick holt die App nach vorn. Die Zahl im Dock leuchtet bei neuen Meldungen; Apps im Dock bekommen ein kleines Badge mit ihrer Anzahl – nur wenn die Zuordnung sicher ist (AUMID, Paket, Programmpfad oder eindeutiger Name). Beim ersten Einschalten fragt Windows nach dem Zugriff; verweigert öffnet „Windows-Einstellungen öffnen“ Datenschutz → Benachrichtigungen. Je nach Windows-Version gibt Windows die Benachrichtigungen nur an Store-Apps heraus – dann sagt das Widget das, statt etwas anzuzeigen. Aktualisiert alle 4 Sekunden, solange es eingeschaltet ist (nicht während eines Spiels im Vollbild).
 
@@ -179,6 +180,10 @@ Die Warteschlange kann über die API nur gelesen werden; „Jetzt abspielen“ b
 ## Infobereich
 
 Der Pfeil im Dock zeigt die Symbole anderer Programme (Discord, Steam …). Klicks gehen wie bei der Windows-Taskleiste an das Programm, Mittelklick heftet ein Symbol direkt ins Dock. Technisch meldet sich GlassBar als zusätzliches Taskleistenfenster und reicht jede Meldung an die Windows-Taskleiste weiter – „Original-Taskleiste zeigen“ hat also weiterhin alle Symbole. Abschalten: Einstellungen → Ansichten & Module → Infobereich.
+
+## Lautstärke pro App
+
+„Lautstärke pro App“ in den Schnelleinstellungen klappt einen Regler je App mit offenem Ton auf; Klick aufs Symbol schaltet stumm.
 
 ## Bluetooth-Geräte
 

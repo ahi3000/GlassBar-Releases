@@ -61,6 +61,7 @@ Look, position, views, controls, media, screens and system behaviour are set her
 ## Look & position
 
 - Display: dock, notch (a narrow pill at the top centre that expands on hover with music, live lyrics, weather, event, timer, Claude and apps) or both – right on the settings overview, under "Position & size" or via right-click on the dock.
+- Notch: place (left/centre/right), unfold by hover, Ctrl + hover or click only, delay (0–1500 ms) and apps for which it stays hidden (program names, separated by commas). Notifications then appear in their own window.
 - Compact dock (default): about 20 % smaller, tabs only as icons. The dock height follows the icon size, and so does the reserved space.
 - Font: Manrope (embedded, SIL OFL) or Segoe UI. One switch toggles between Dark and White Matte.
 - Colour scheme: dark (graphite), light or "Like Windows" (follows the Windows app mode live).
@@ -100,7 +101,7 @@ Every source can be switched off under Settings → Position & size → Live act
 
 All off by default; clicking the widget in the dock opens its view, position under "Views & modules".
 
-- Local: system monitor (CPU/GPU/RAM), network rate, clipboard (in memory only, password managers are skipped), Pomodoro, notes/to-do (`%AppData%\GlassBar\notes.json`), downloads (drag into other apps), recycle bin, microphone & camera, device battery (Bluetooth, controllers), world clock, screen time (`%AppData%\GlassBar\screentime.json`, 28 days), color picker.
+- Local: system monitor (CPU/GPU/RAM and the five top processes, measured only while the card is open), network rate, clipboard (in memory only, password managers are skipped), Pomodoro, notes/to-do (`%AppData%\GlassBar\notes.json`), downloads (drag into other apps), recycle bin, microphone & camera, device battery (Bluetooth, controllers), world clock, screen time (`%AppData%\GlassBar\screentime.json`, 28 days), color picker.
 - With internet, only after switching on: GitHub (via the signed-in GitHub CLI `gh`, no token in GlassBar), services (own URLs or `host:port`, checked every 5 minutes), prices (CoinGecko, Stooq).
 - Notifications (local): reads the Windows notifications (in memory only), grouped by app with time; "dismiss" removes one, "clear all" empties the notification center, a click brings the app to the front. The count in the dock lights up for new notifications; apps in the dock get a small badge with their count – only when the match is certain (AUMID, package, program path or unique name). The first time it is switched on, Windows asks for access; if denied, "Open Windows Settings" opens Privacy → Notifications. Depending on the Windows version, Windows only hands notifications to Store apps – then the widget says so instead of showing something. Refreshes every 4 seconds while switched on (not during a fullscreen game).
 - Own widgets from a script, URL or file: see [CustomWidgets.md](CustomWidgets.md).
@@ -187,6 +188,10 @@ The queue can only be read via the API; "play now" needs Spotify Premium.
 ## Tray
 
 The arrow in the dock shows the icons of other programs (Discord, Steam …). Clicks go to the program like with the Windows taskbar, a middle click pins an icon straight into the dock. Technically GlassBar registers as an additional taskbar window and passes every message on to the Windows taskbar – so "show original taskbar" still has all icons. Switch off: Settings → Views & modules → Notification area.
+
+## Volume per app
+
+"Volume per app" in the quick settings unfolds one slider per app using audio; a click on the icon mutes it.
 
 ## Bluetooth devices
 

@@ -38,10 +38,10 @@ Ein Klick auf ein Modul öffnet eine eigene Karte darüber: Kalender, Wetter, Sc
 | 📸 **Bildschirmfotos** | Bereich (Strg+Alt+S), Bildschirm oder Fenster als PNG und in die Zwischenablage, Verlauf mit Vorschau, Texterkennung (Windows-OCR, lokal) |
 | 📝 **Schnellnotizen** | Strg+Alt+N öffnet überall ein Eingabefenster, Notizen mit Terminen verknüpfen, Hinweis in Kalender-Karte und Notch, Erinnerung 5 Minuten vorher |
 | 🏠 **Smart Home** | Home Assistant: Lichter mit Helligkeit, Schalter, Szenen, Skripte, Rollos, Sensoren und Thermostate; Token DPAPI-verschlüsselt |
-| 🧩 **Widgets** | Systemmonitor (mit CPU-, GPU- und RAM-Modell), Netzwerk, Zwischenablage, Pomodoro, Notizen, Downloads, Papierkorb, Mikrofon & Kamera, Geräte-Akku, Weltuhr, Bildschirmzeit, Farbpipette, GitHub, Dienste und Kurse |
+| 🧩 **Widgets** | Systemmonitor (mit CPU-, GPU- und RAM-Modell und den größten Verbrauchern), Netzwerk, Zwischenablage, Pomodoro, Notizen, Downloads, Papierkorb, Mikrofon & Kamera, Geräte-Akku, Weltuhr, Bildschirmzeit, Farbpipette, GitHub, Dienste und Kurse |
 | 🛠️ **Eigene Widgets** | Ordner mit `widget.json` + beliebigem Skript (PowerShell, Python …), URL oder Datei – wird zum Dock-Modul mit Karte, mit eigenen Einstellungsfeldern, vier Vorlagen und Live-Neuladen. [Anleitung](EigeneWidgets.md) |
 | 🎨 **Design-Studio** | 17 Vorlagen (dunkel und hell), eigene Farben mit zweiter Akzentfarbe als Verlauf, Akzent-Schimmer, Ecken, Rahmen, Kanten, Schatten, Körnung, Symbolabstand, Dock-Höhe und Schrift; als Datei exportieren und importieren |
-| 💊 **Notch-Modus** | Schmale Pille oben, die beim Darüberfahren mit Musik, Wetter, Termin und Claude aufklappt, mit Live-Aktivitäten für Downloads, Timer, Claude Code und CI-Läufe |
+| 💊 **Notch-Modus** | Schmale Pille oben (links, mittig oder rechts), die bei Maus, Strg + Maus oder Klick mit Musik, Wetter, Termin und Claude aufklappt, mit Live-Aktivitäten für Downloads, Timer, Claude Code und CI-Läufe |
 | ⚙️ **Einstellungen** | Gruppierte Navigation, Live-Vorschau neben jeder Seite, die jede Änderung an einem Mini-Dock zeigt, Profile mit automatischem Umschalten (Akku, Netzteil, Monitore) |
 | 📰 **Neuigkeiten** | Alle Versionen als Zeitleiste mit Suche, Vorschau auf ein bereitliegendes Update und Hinweis auf die Neuerungen nach jedem Update |
 | 🛟 **Absturzschutz** | Ein Wächterprozess holt die Taskleiste zurück und startet GlassBar neu |
